@@ -1,0 +1,74 @@
+/* LaporanPetugas.css */
+.laporan-container {
+    padding: 20px;
+    background-color: #87ceeb; /* Warna biru muda latar belakang sesuai gambar */
+    min-height: 100vh;
+}
+
+.laporan-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-top: 8px solid #ffcc00; /* Garis kuning khas tema kamu */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.laporan-title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 24px;
+}
+
+.laporan-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.laporan-table th {
+    padding: 15px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #eee;
+}
+
+.laporan-table td {
+    padding: 15px;
+    text-align: center;
+    color: #555;
+    border-bottom: 1px solid #fafafa;
+}
+
+.btn-cetak-laporan {
+    background-color: #d9534f; /* Warna merah sesuai tombol simpan/hapus kamu */
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: block;
+    margin: 20px auto 0;
+    transition: 0.3s;
+}
+
+.btn-cetak-laporan:hover {
+    background-color: #c9302c;
+}
+
+@media print {
+    .btn-cetak-laporan, .sidebar { 
+        display: none !important; 
+    }
+    .laporan-container {
+        background-color: white;
+        padding: 0;
+    }
+    .laporan-card {
+        box-shadow: none;
+        border: none;
+    }
+}

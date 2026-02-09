@@ -1,0 +1,42 @@
+.peminjaman-page {
+    display: flex;
+    justify-content: center; /* Kunci agar ke tengah */
+    gap: 20px;
+    padding: 20px;
+    background-color: #87ceeb;
+}
+
+/* Kartu Form (Kiri) */
+.peminjaman-card:first-child {
+    flex: 1; /* Ukuran lebih kecil */
+    max-width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 10px solid #ffcc00;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Kartu Tabel (Kanan) */
+.peminjaman-card:last-child {
+    flex: 2; /* Ukuran lebih lebar */
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 10px solid #ffcc00;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.peminjaman-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.peminjaman-table th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-edit { background: #4da6ff; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; margin-right: 5px; }
+.btn-hapus { background: #ff4d4d; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; }

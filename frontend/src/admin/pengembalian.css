@@ -1,0 +1,134 @@
+/* Layout Dasar */
+.pengembalian-page {
+    padding: 30px;
+    background-color: #87ceeb; /* Sky Blue sesuai screenshot kamu */
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Wrapper */
+.pengembalian-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid #ffcc00; /* Aksen Kuning Perpustakaan */
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pengembalian-card h3 {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Form Styling */
+.pengembalian-group {
+    margin-bottom: 15px;
+}
+
+.pengembalian-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.pengembalian-group input, 
+.pengembalian-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Penting agar tidak meluber */
+}
+
+.pengembalian-group input:focus {
+    border-color: #ffcc00;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 204, 0, 0.5);
+}
+
+/* Button Simpan */
+.pengembalian-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #d32f2f; /* Merah Bold */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.pengembalian-btn:hover {
+    background-color: #b71c1c;
+}
+
+/* Tabel Styling */
+.pengembalian-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.pengembalian-table th {
+    background-color: #f1f1f1;
+    padding: 12px;
+    border-bottom: 2px solid #ddd;
+    text-align: center;
+    color: #333;
+}
+
+.pengembalian-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    color: #555;
+}
+
+/* Badge Status & Denda */
+.badge-denda {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Button Aksi */
+.btn-hapus {
+    background-color: #ff4d4d;
+    color: white !important; /* Memastikan teks putih terlihat */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-hapus:hover {
+    background-color: #cc0000;
+}
+
+
+@media (max-width: 600px) {
+    .pengembalian-page {
+        padding: 10px;
+    }
+    .pengembalian-card {
+        padding: 15px;
+    }
+}

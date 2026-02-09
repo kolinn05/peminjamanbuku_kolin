@@ -1,0 +1,83 @@
+.kategori-page-container {
+  flex: 1;
+  padding: 30px;
+  background-color: #8fd0ea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Judul */
+.kategori-page-container h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Card form */
+.kategori-form-card {
+  background: #fff;
+  width: 450px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  margin-bottom: 35px;
+  border-top: 8px solid #ffd400;
+}
+
+/* form */
+.kategori-form-card .form-group {
+  margin-bottom: 15px;
+}
+
+.kategori-form-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.kategori-form-card input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* table */
+.kategori-table {
+  width: 65%;
+  background: #fff;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.kategori-table th,
+.kategori-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.kategori-table th {
+  background: #f5f5f5;
+}
+
+/* tombol */
+.btn-edit {
+  background: #ffd400;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}

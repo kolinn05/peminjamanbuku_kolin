@@ -1,0 +1,80 @@
+/* Container Utama */
+.log-container {
+  padding: 20px;
+  background-color: #f4f7f6; /* Warna latar belakang lembut */
+  min-height: 100vh;
+}
+
+/* Judul dan Sub-judul */
+.log-header-title {
+  color: #2c3e50;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.log-subtitle {
+  color: #7f8c8d;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+/* Kotak Tabel (Card) */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden; /* Agar border-radius memotong tabel */
+  border: 1px solid #e0e0e0;
+}
+
+/* Styling Tabel */
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.log-table th {
+  background-color: #f8f9fa;
+  color: #34495e;
+  padding: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #edf2f7;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.log-table td {
+  padding: 15px;
+  border-bottom: 1px solid #edf2f7;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+/* Hover Effect pada baris */
+.log-table tr:hover {
+  background-color: #f1f8ff;
+  transition: 0.2s;
+}
+
+/* Badge atau Penekanan Teks */
+.user-badge {
+  font-weight: bold;
+  color: #2980b9;
+  background: #e1f5fe;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.timestamp {
+  color: #95a5a6;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px !important;
+  color: #bdc3c7;
+  font-style: italic;
+}

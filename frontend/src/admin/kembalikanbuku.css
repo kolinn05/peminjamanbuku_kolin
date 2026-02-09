@@ -1,0 +1,80 @@
+/* Container utama untuk background biru muda penuh */
+.peminjaman-page {
+    background-color: #87ceeb; /* Biru langit sesuai tema kamu */
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Kartu putih untuk form pengembalian */
+.peminjaman-card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-top: 10px solid #ffcc00; /* Garis kuning tebal di atas */
+}
+
+/* Judul Form */
+.peminjaman-card h3 {
+    text-align: center;
+    color: #333;
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Jarak antar elemen input */
+.peminjaman-group {
+    margin-bottom: 20px;
+}
+
+.peminjaman-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Styling Input dan Select */
+.peminjaman-group select,
+.peminjaman-group input[type="date"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #f0f0f0;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.peminjaman-group select:focus,
+.peminjaman-group input[type="date"]:focus {
+    border-color: #87ceeb;
+    background-color: #f9f9f9;
+}
+
+/* Tombol Simpan warna Merah */
+.peminjaman-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #d9534f; /* Merah sesuai tombol Logout */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.peminjaman-btn:hover {
+    background-color: #c9302c;
+    box-shadow: 0 4px 12px rgba(217, 83, 79, 0.3);
+}

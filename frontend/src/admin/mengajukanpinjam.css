@@ -1,0 +1,80 @@
+.pinjam-bg {
+    background-color: #87ceeb; 
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.pinjam-card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-top: 10px solid #ffcc00; /* Garis kuning sesuai tema kamu */
+}
+
+.pinjam-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+/* Pengaturan jarak antar input */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Styling Input, Select, dan Date */
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    outline: none;
+}
+
+.form-input:focus {
+    border-color: #87ceeb;
+}
+
+/* Tombol Kirim warna Merah */
+.btn-ajukan {
+    width: 100%;
+    padding: 15px;
+    background-color: #d9534f; /* Merah sesuai tombol Logout/Hapus kamu */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-ajukan:hover {
+    background-color: #c9302c;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 480px) {
+    .pinjam-card {
+        padding: 20px;
+    }
+}

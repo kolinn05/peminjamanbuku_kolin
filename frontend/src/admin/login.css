@@ -1,0 +1,80 @@
+/* Container Utama: Background Biru Langit & Konten di Tengah */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Tengah horizontal */
+    align-items: center;     /* Tengah vertikal */
+    background: #e3f2fd;     /* Biru Langit */
+    margin: 0;
+}
+
+/* Card Login: Putih & Aksen Kuning */
+.login-card {
+    background: white;
+    padding: 40px;
+    width: 350px; /* Ukuran kotak yang pas */
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-top: 10px solid #f1c40f; /* Aksen Kuning di Atas */
+    text-align: center;
+}
+
+.login-card h2 {
+    color: #2980b9; /* Biru Tua */
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Form: Memastikan SEMUA isi tumpuk ke bawah (Vertikal) */
+.login-form {
+    display: flex;
+    flex-direction: column; /* INI KUNCINYA AGAR TIDAK KE SAMPING */
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #34495e;
+}
+
+/* Inputan: Lebar Penuh */
+.login-form input, 
+.login-form select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ecf0f1;
+    border-radius: 10px;
+    box-sizing: border-box; /* Mencegah melebar keluar kotak */
+}
+
+/* Fokus input jadi kuning */
+.login-form input:focus {
+    outline: none;
+    border-color: #f1c40f;
+}
+
+/* Tombol Login: Merah */
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background-color: #e74c3c; /* Merah */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #c0392b; /* Merah lebih gelap */
+}

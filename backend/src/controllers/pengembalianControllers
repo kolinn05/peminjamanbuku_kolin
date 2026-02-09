@@ -1,0 +1,40 @@
+const koneksi = require("../models/db");
+
+const getPengembalian = (req, res) => {
+    const q = `SELECT pengembalian.*, peminjaman.nama_peminjam, peminjaman.judul_buku 
+               FROM pengembalian 
+               JOIN peminjaman ON pengembalian.peminjaman_id = peminjaman.id`;
+    koneksi.query(q, (err, result) => {
+        if (err) return res.status(500).json({ error: err.message });
+        res.json(result);
+    });
+};
+
+const storePengembalian = (req, res) => {
+    const { peminjaman_id, tanggal_kembali } = req.body;
+
+    // 1. Update status di tabel peminjaman menjadi 'Selesai'
+    const queryUpdate = "UPDATE peminjaman SET status = 'Selesai' WHERE id = ?";
+    
+    koneksi.query(queryUpdate, [peminjaman_id], (err, result) => {
+        if (err) return res.status(500).json({ error: err.message });
+        
+        // 2. Opsi: Masukkan ke tabel riwayat_pengembalian jika ada
+        const queryInsert = "INSERT INTO pengembalian (peminjaman_id, tanggal_kembali) VALUES (?, ?)";
+        koneksi.query(queryInsert, [peminjaman_id, tanggal_kembali], (err2) => {
+            if (err2) return res.status(500).json({ error: err2.message });
+            res.status(201).json({ message: "Buku berhasil dikembalikan" });
+        });
+    });
+};
+
+const destroyPengembalian = (req, res) => {
+    const { id } = req.params;
+    const q = "DELETE FROM pengembalian WHERE id = ?"; // Pastikan nama tabel pas
+    koneksi.query(q, [id], (err, result) => {
+        if (err) return res.status(500).json({ error: err.message });
+        res.status(200).json({ message: "Data pengembalian berhasil dihapus" });
+    });
+};;
+
+module.exports = { getPengembalian, storePengembalian, destroyPengembalian };

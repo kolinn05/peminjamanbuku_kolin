@@ -1,0 +1,164 @@
+/* ================= RESET & GLOBAL ================= */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #87CEEB;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= LAYOUT ================= */
+.app-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* SIDEBAR (Layout.jsx) */
+.sidebar {
+  width: 260px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+/* ================= HALAMAN USER ================= */
+.user-page-container {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CARD USER */
+.form-user-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  border-top: 10px solid #FFD700;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* FORM USER SAJA */
+.user-page-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.user-page-container input,
+.user-page-container select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+}
+
+/* ================= BUKU ================= */
+.buku-container {
+  flex: 1;
+  padding: 30px;
+}
+
+/* FORM BUKU (HORIZONTAL) */
+.buku-container form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.buku-container input,
+.buku-container select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: auto;
+}
+
+/* TABEL BUKU */
+.buku-container table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+.buku-container th {
+  background: #2c3e50;
+  color: white;
+  padding: 12px;
+}
+
+.buku-container td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+/* ================= KATEGORI ================= */
+.kategori-container {
+  flex: 1;
+  padding: 30px;
+}
+
+.kategori-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.kategori-container table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+/* ================= KEMBALI ================= */
+.kembali-container {
+  flex: 1;
+  padding: 30px;
+}
+
+/* ================= BUTTON ================= */
+.btn-primary {
+  background-color: #FF0000;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.app-layout { display: flex; }
+.sidebar { width: 260px; flex-shrink: 0; }
+/* ================= ADMIN LAYOUT ================= */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* sidebar sudah benar */
+.sidebar {
+  width: 260px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+/* INI YANG WAJIB ADA */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  margin-left: 260px; /* sama dengan lebar sidebar */
+}
